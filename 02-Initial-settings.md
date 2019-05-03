@@ -26,4 +26,4 @@ The LOGIN MANAGEMENT area will be activated, in this area click on the CREATE NE
 
 ![initialSettings5](https://user-images.githubusercontent.com/49475604/56502593-21f50300-6513-11e9-98fe-85e69d998e37.png)
 
-Once done close the settings form and see how to [Create a new project](https://github.com/mzisa/saleforce-org-manager/wiki/03-Create-a-new-project).
+Once done close the settings form and see how to [Create a new project](https://github.com/mzisa/salesforce-org-manager/wiki/03-Create-a-new-project).

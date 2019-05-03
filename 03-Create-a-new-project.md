@@ -19,4 +19,4 @@ To check the content of the project on your filesystem you may navigate to the p
 
 ![CreateNewProject4](https://user-images.githubusercontent.com/49475604/56503964-59fe4500-6517-11e9-995f-a423fe14c6c8.png)
 
-At this stage you have created a new Salesforce project but it is currently empty. To add some metadata to your project, have a look on how to [Edit your project](https://github.com/mzisa/saleforce-org-manager/wiki/04-Edit-your-project)
+At this stage you have created a new Salesforce project but it is currently empty. To add some metadata to your project, have a look on how to [Edit your project](https://github.com/mzisa/salesforce-org-manager/wiki/04-Edit-your-project)

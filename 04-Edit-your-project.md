@@ -23,4 +23,4 @@ The metadata tree for the ORG will be reloaded and now if you expand the ApexCla
 
 Congratulations!!! You just added some items to your project from your ORG.
 
-Beyond that edit your project adding metadata already existing in your ORG, Salesforce Org Manager let you create new metadata items inside your ORG and update your project at the same time: to explore the latter option let's see [how to create a new Apex class](hhttps://github.com/mzisa/saleforce-org-manager/wiki/05-Create-a-new-Apex-class)
+Beyond that edit your project adding metadata already existing in your ORG, Salesforce Org Manager let you create new metadata items inside your ORG and update your project at the same time: to explore the latter option let's see [how to create a new Apex class](hhttps://github.com/mzisa/salesforce-org-manager/wiki/05-Create-a-new-Apex-class)
