@@ -9,9 +9,7 @@ Next you will be logged on your Salesforce org which will be the metadata source
 > The credentials used to login are the ones you set previously as default login in the SETTINGS form: this is a convenient feature if your work intensively on a DEV org and no need to access any other orgs in the near future.
 Of course you can always set another org as the default one or choose to do not have a default login, in the last case you can either login manually or choosing a login from the provided dropdown options located in the LOGIN form.
 
-Once you get logged in, you will be redirected to the main form to manage your project. **Your project data are not committed on your disk yet**, to do this, please click on the UPDATE PROJECT button.
-
-![CreateNewProject3](https://user-images.githubusercontent.com/49475604/56503874-10adf580-6517-11e9-8e9d-f6e9e263230f.png)
+Once you get logged in, you will be redirected to the main form to manage your project.
 
 **Congratulations!!! You have just created your first Salesforce Org Manager project** 👍 
 
